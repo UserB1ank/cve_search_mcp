@@ -1,5 +1,7 @@
 # CVE Search MCP Server
 
+[English](README_EN.md) | 中文
+
 基于 [CIRCL CVE API](https://cve.circl.lu) 的 MCP (Model Context Protocol) 服务端，提供 CVE 漏洞查询能力。
 
 ## 功能
