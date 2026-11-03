@@ -1,0 +1,44 @@
+{
+  "name": "cve-search-mcp",
+  "version": "0.2.0",
+  "description": "CIRCL CVE search tools for MCP clients, with one-command npx setup",
+  "type": "module",
+  "bin": {
+    "cve-search-mcp": "bin/cve-search-mcp.js"
+  },
+  "exports": "./src/server.js",
+  "files": [
+    "bin/",
+    "src/*.js",
+    "README.md",
+    "README_EN.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node bin/cve-search-mcp.js",
+    "test": "node --test",
+    "test:deployment": "node --test checks/deployment.js",
+    "prepublishOnly": "npm test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UserB1ank/cve_search_mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "cve",
+    "circl",
+    "security",
+    "model-context-protocol"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "cross-spawn": "7.0.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "smol-toml": "1.9.1"
+  }
+}
